@@ -1,0 +1,822 @@
+﻿<!DOCTYPE html>
+<html class="no-js" lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Anglo Consultores es una franquicia de consultoría empresarial integral para transformar empresas, profesionalizar negocios y escalar resultados.">
+
+        <!-- Site Title -->
+        <title>Anglo Consultores | Franquicia de Consultoría Empresarial</title>
+
+        <!-- Place favicon.ico in the root directory -->
+        <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+
+        <!-- CSS here -->
+        <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+        <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+        <link rel="stylesheet" href="assets/css/venobox.min.css">
+        <link rel="stylesheet" href="assets/css/odometer.min.css">
+        <link rel="stylesheet" href="assets/css/nice-select.css">
+        <link rel="stylesheet" href="assets/css/carouselTicker.css">
+        <link rel="stylesheet" href="assets/css/swiper.min.css">
+        <link rel="stylesheet" href="assets/css/main.css">
+        <link rel="stylesheet" href="assets/css/ajustes.css?v=20261216b">
+        <style>
+            .anglo-pill-wrap {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 12px;
+                margin-top: 32px;
+            }
+            .anglo-pill {
+                border: 1px solid rgba(9, 57, 95, 0.16);
+                border-radius: 999px;
+                color: #09395f;
+                font-size: 14px;
+                font-weight: 500;
+                padding: 10px 18px;
+            }
+            .anglo-lead {
+                color: #09395f;
+                font-size: 24px;
+                font-weight: 600;
+                line-height: 1.45;
+                margin-bottom: 20px;
+            }
+            .anglo-quote {
+                background: #09395f;
+                border-radius: 22px;
+                color: #fff;
+                margin-top: 24px;
+                padding: 28px 30px;
+            }
+            .anglo-metric-card,
+            .anglo-card {
+                background: #fff;
+                border: 1px solid rgba(9, 57, 95, 0.08);
+                border-radius: 22px;
+                box-shadow: 0 22px 60px rgba(11, 44, 74, 0.08);
+                height: 100%;
+                padding: 32px;
+            }
+            .anglo-metric-card {
+                text-align: center;
+            }
+            .anglo-metric-card .number {
+                color: #09395f;
+                display: block;
+                font-size: 54px;
+                font-weight: 700;
+                line-height: 1;
+                margin-bottom: 14px;
+            }
+            .anglo-metric-card p,
+            .anglo-card p:last-child {
+                margin-bottom: 0;
+            }
+            .anglo-list,
+            .anglo-check-list,
+            .anglo-mini-list {
+                list-style: none;
+                margin: 0;
+                padding: 0;
+            }
+            .anglo-list li,
+            .anglo-check-list li,
+            .anglo-mini-list li {
+                padding-left: 24px;
+                position: relative;
+            }
+            .anglo-list li + li,
+            .anglo-check-list li + li,
+            .anglo-mini-list li + li {
+                margin-top: 14px;
+            }
+            .anglo-list li::before,
+            .anglo-check-list li::before,
+            .anglo-mini-list li::before {
+                color: #e3c84f;
+                content: "+";
+                font-weight: 700;
+                left: 0;
+                position: absolute;
+                top: 0;
+            }
+            .anglo-section-dark {
+                background-color: #09395f;
+                position: relative;
+            }
+            .anglo-section-dark::before {
+                background-image: url("assets/img/shapes/bg-pattern.png");
+                content: "";
+                inset: 0;
+                opacity: 0.18;
+                position: absolute;
+            }
+            .anglo-section-dark .container {
+                position: relative;
+                z-index: 1;
+            }
+            .anglo-step-card {
+                background: rgba(255, 255, 255, 0.08);
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                border-radius: 22px;
+                color: #fff;
+                height: 100%;
+                padding: 32px 28px;
+            }
+            .anglo-step-card .step-number {
+                color: #e3c84f;
+                display: block;
+                font-size: 42px;
+                font-weight: 700;
+                line-height: 1;
+                margin-bottom: 18px;
+            }
+            .anglo-step-card h4,
+            .anglo-card h4 {
+                font-size: 28px;
+                margin-bottom: 14px;
+            }
+            .anglo-step-card h4,
+            .anglo-step-card p {
+                color: #fff;
+            }
+            .anglo-area-card h4 {
+                font-size: 26px;
+            }
+            .anglo-card-dark {
+                background: #0f4a78;
+                border-color: rgba(255, 255, 255, 0.1);
+                color: #fff;
+            }
+            .anglo-card-dark h3,
+            .anglo-card-dark h4,
+            .anglo-card-dark p,
+            .anglo-card-dark li {
+                color: #fff;
+            }
+            .anglo-kicker {
+                color: #e3c84f;
+                display: inline-block;
+                font-size: 13px;
+                font-weight: 700;
+                letter-spacing: 0.12em;
+                margin-bottom: 14px;
+                text-transform: uppercase;
+            }
+            .anglo-results-grid {
+                display: grid;
+                gap: 16px;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                margin-top: 30px;
+            }
+            .anglo-result-item {
+                background: #fff;
+                border: 1px solid rgba(9, 57, 95, 0.08);
+                border-radius: 18px;
+                color: #09395f;
+                font-size: 18px;
+                font-weight: 600;
+                padding: 20px 22px;
+            }
+            .anglo-vision-card {
+                background: linear-gradient(180deg, #0b4772 0%, #082f4d 100%);
+                border-radius: 24px;
+                color: #fff;
+                padding: 38px 34px;
+                height: 100%;
+            }
+            .anglo-vision-card h3,
+            .anglo-vision-card p {
+                color: #fff;
+            }
+            @media only screen and (max-width: 767px) {
+                .anglo-lead {
+                    font-size: 20px;
+                }
+                .anglo-results-grid {
+                    grid-template-columns: 1fr;
+                }
+                .anglo-metric-card .number {
+                    font-size: 44px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Preloader -->
+        <div id="preloader">
+            <div id="container" class="container-preloader">
+                <div class="preloader-anim">
+                    <div class="loading" data-loading-text="Anglo"></div>
+                </div>
+                <div class="preloader-area area-left"></div>
+                <div class="preloader-area area-right"></div>
+            </div>
+        </div>
+
+        <!-- header-area-start -->
+        <header class="header sticky-active">
+            <div class="primary-header">
+                <div class="header-wrap">
+                    <div class="primary-header-inner">
+                        <div class="header-logo d-lg-block">
+                            <a href="index.html">
+                                <img src="assets/img/logo/logo-1.png" alt="logo">
+                            </a>
+                        </div>
+                        <div class="header-menu-wrap">
+                            <div class="mobile-menu-items">
+                                <ul>
+                                    <li class="menu-item-has-children">
+                                        <a href="index.html">Inicio</a>
+                                        <ul>
+                                            <li><a href="index.html">Consultoría Empresarial</a></li>
+                                            <li><a href="index-2.html">Consultoría Financiera</a></li>
+                                            <li><a href="index-3.html">Consultoría Corporativa</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="about.html">Nosotros</a></li>
+                                    <li class="menu-item-has-children">
+                                        <a href="#">Páginas</a>
+                                        <ul>
+                                            <li><a href="portfolio.html">Casos</a></li>
+                                            <li><a href="team.html">Equipo</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="menu-item-has-children">
+                                        <a href="service.html">Servicios</a>
+                                        <ul>
+                                            <li><a href="service.html">Servicios</a></li>
+                                            <li><a href="service-details.html">Detalle de Servicio</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="franquicias/index.html">Franquicias</a></li>
+                                    <li class="menu-item-has-children">
+                                        <a href="blog-grid.html">Blog</a>
+                                        <ul>
+                                            <li><a href="blog-grid.html">Blog Grid</a></li>
+                                            <li><a href="blog-standard.html">Blog Standard</a></li>
+                                            <li><a href="blog-details.html">Detalle del Blog</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="contact.html">Contacto</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <!-- /.header-menu-wrap -->
+                        <div class="header-right-wrap">
+                            <div class="header-right">
+                                <div class="header-btn-wrap">
+                                    <a href="contact.html" class="cp-primary-btn header-btn">
+                                        <span class="btn-text">
+                                            <span class="btn-text-1">Hablemos</span>
+                                            <span class="btn-text-2">Hablemos</span>
+                                        </span>
+                                    </a>
+                                </div>
+                                <div class="sidebar-icon">
+                                    <button class="sidebar-trigger open">
+                                        <span></span>
+                                        <span></span>
+                                        <span></span>
+                                    </button>
+                                </div>
+                                <div class="header-right-item d-lg-none d-md-block">
+                                    <a href="javascript:void(0)" class="mobile-side-menu-toggle">
+                                        <img src="assets/img/icon/mobile-menu.png" alt="icon">
+                                    </a>
+                                </div>
+                            </div>
+                            <!-- /.header-right -->
+                        </div>
+                    </div>
+                    <!-- /.primary-header-inner -->
+                </div>
+            </div>
+        </header>
+        <!-- /.Main Header -->
+
+        <div id="popup-search-box">
+            <div class="box-inner-wrap d-flex align-items-center">
+                <form id="form" action="#" method="get" role="search">
+                    <input id="popup-search" type="text" name="s" placeholder="Escriba aquí...">
+                </form>
+                <div class="search-close"><i class="fa-sharp fa-regular fa-xmark"></i></div>
+            </div>
+        </div>
+        <!-- /#popup-search-box -->
+
+        <div id="sidebar-area" class="sidebar-area">
+            <button class="sidebar-trigger close">
+                <svg
+                    class="sidebar-close"
+                    xmlns="http://www.w3.org/2000/svg"
+                    xmlns:xlink="http://www.w3.org/1999/xlink"
+                    x="0px"
+                    y="0px"
+                    width="16px"
+                    height="12.7px"
+                    viewBox="0 0 16 12.7"
+                    style="enable-background: new 0 0 16 12.7"
+                    xml:space="preserve">
+                    <g>
+                        <rect
+                            x="0"
+                            y="5.4"
+                            transform="matrix(0.7071 -0.7071 0.7071 0.7071 -2.1569 7.5208)"
+                            width="16"
+                            height="2"
+                        ></rect>
+                        <rect
+                            x="0"
+                            y="5.4"
+                            transform="matrix(0.7071 0.7071 -0.7071 0.7071 6.8431 -3.7929)"
+                            width="16"
+                            height="2"
+                        ></rect>
+                    </g>
+                </svg>
+            </button>
+            <div class="side-menu-content">
+                <div class="side-menu-logo">
+                    <a class="dark-img d-none d-lg-block" href="index.html"><img src="assets/img/logo/logo-1.png" alt="logo"></a>
+                    <a class="dark-img d-lg-none d-block" href="index.html"><img src="assets/img/logo/logo-1.png" alt="logo"></a>
+                </div>
+                <div class="side-menu-wrap"></div>
+                <div class="side-menu-about">
+                    <div class="side-menu-header">
+                        <h3>Anglo Consultores</h3>
+                    </div>
+                    <p>Franquicia de consultoría empresarial integral para transformar empresas, profesionalizar negocios y escalar resultados.</p>
+                    <a href="contact.html" class="cp-primary-btn">
+                        <span class="btn-text">
+                            <span class="btn-text-1">Solicitar información</span>
+                            <span class="btn-text-2">Solicitar información</span>
+                        </span>
+                    </a>
+                </div>
+                <div class="side-menu-contact">
+                    <div class="side-menu-header">
+                        <h3>Enfoque</h3>
+                    </div>
+                    <ul class="side-menu-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110.</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="service.html">Diagnóstico, KPIs, acompañamiento y ejecución.</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope-open-text"></i>
+                            <a href="contact.html">Franquicia empresarial con soporte continuo.</a>
+                        </li>
+                    </ul>
+                </div>
+                <ul class="side-menu-social">
+                    <li class="facebook"><a href="https://www.facebook.com/profile.php?id=61597690558213" target="_blank" rel="noopener noreferrer" aria-label="Facebook Anglo Consultores"><i class="fab fa-facebook-f"></i></a></li>
+                    <li class="instagram"><a href="https://www.instagram.com/angloconsultoresonline/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Anglo Consultores"><i class="fab fa-instagram"></i></a></li>
+                    <li class="linkedin"><a href="https://www.linkedin.com/in/anglo-consultores-636831456/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Anglo Consultores"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li class="youtube"><a href="https://www.youtube.com/@AngloConsultoresOnline" target="_blank" rel="noopener noreferrer" aria-label="YouTube Anglo Consultores"><i class="fab fa-youtube"></i></a></li>
+                    <li class="tiktok"><a href="https://www.tiktok.com/@angloconsultores" target="_blank" rel="noopener noreferrer" aria-label="TikTok Anglo Consultores"><i class="fab fa-tiktok"></i></a></li>
+                    <li class="x-twitter"><a href="https://x.com/Angloconsultor" target="_blank" rel="noopener noreferrer" aria-label="X Anglo Consultores"><svg class="icon-x" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a></li>
+</ul>
+            </div>
+        </div>
+        <!--/.sidebar-area-->
+
+        <div class="mobile-side-menu">
+            <div class="side-menu-content">
+                <div class="side-menu-head">
+                    <a href="index.html"><img src="assets/img/logo/logo-1.png" alt="logo"></a>
+                    <button class="mobile-side-menu-close"><i class="fa-regular fa-xmark"></i></button>
+                </div>
+                <div class="side-menu-wrap"></div>
+                <div class="side-menu-contact">
+                    <div class="side-menu-header">
+                        <h3>Enfoque</h3>
+                    </div>
+                    <ul class="side-menu-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110.</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="service.html">Diagnóstico, KPIs, acompañamiento y ejecución.</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope-open-text"></i>
+                            <a href="contact.html">Franquicia empresarial con soporte continuo.</a>
+                        </li>
+                    </ul>
+                </div>
+                <ul class="side-menu-social">
+                    <li class="facebook"><a href="https://www.facebook.com/profile.php?id=61597690558213" target="_blank" rel="noopener noreferrer" aria-label="Facebook Anglo Consultores"><i class="fab fa-facebook-f"></i></a></li>
+                    <li class="instagram"><a href="https://www.instagram.com/angloconsultoresonline/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Anglo Consultores"><i class="fab fa-instagram"></i></a></li>
+                    <li class="linkedin"><a href="https://www.linkedin.com/in/anglo-consultores-636831456/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Anglo Consultores"><i class="fab fa-linkedin-in"></i></a></li>
+                    <li class="youtube"><a href="https://www.youtube.com/@AngloConsultoresOnline" target="_blank" rel="noopener noreferrer" aria-label="YouTube Anglo Consultores"><i class="fab fa-youtube"></i></a></li>
+                    <li class="tiktok"><a href="https://www.tiktok.com/@angloconsultores" target="_blank" rel="noopener noreferrer" aria-label="TikTok Anglo Consultores"><i class="fab fa-tiktok"></i></a></li>
+                    <li class="x-twitter"><a href="https://x.com/Angloconsultor" target="_blank" rel="noopener noreferrer" aria-label="X Anglo Consultores"><svg class="icon-x" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a></li>
+</ul>
+            </div>
+        </div>
+        <!-- /.mobile-side-menu -->
+        <div class="mobile-side-menu-overlay"></div>
+
+        <section class="page-header">
+            <div class="bg-pattern" data-background="assets/img/shapes/bg-pattern.png"></div>
+            <div class="container">
+                <div class="page-header-content text-center">
+                    <h1 class="title">Anglo Consultores</h1>
+                    <h4 class="sub-title"><a class="home" href="index.html">Inicio </a><span></span><span class="inner-page">Franquicia empresarial</span></h4>
+                </div>
+            </div>
+        </section>
+        <!-- ./ page-header -->
+
+        <section class="about-section-3 pt-150 pb-120">
+            <div class="container">
+                <div class="row align-items-center gy-5">
+                    <div class="col-lg-7">
+                        <div class="section-heading heading-2">
+                            <h4 class="sub-heading" data-text-animation="fade-in" data-duration="1.5"><img src="assets/img/icon/section-heading.png" alt="icon">Franquicia de consultoría empresarial integral</h4>
+                            <h2 class="section-title" data-text-animation="fade-in-right" data-split="char" data-duration="0.6" data-stagger="0.03">Transformamos empresas. <br>Profesionalizamos negocios. <br><span>Escalamos resultados.</span></h2>
+                        </div>
+                        <p class="anglo-lead">Anglo Consultores es una red internacional de consultoría empresarial enfocada en el desarrollo, crecimiento y transformación de pymes, emprendedores y organizaciones en distintos sectores.</p>
+                        <p>Nuestro modelo integra más de 24 áreas de gestión empresarial, cubriendo el ciclo completo del negocio: desde la creación de una idea hasta la expansión internacional, la profesionalización y la sucesión generacional.</p>
+                        <div class="anglo-pill-wrap">
+                            <span class="anglo-pill">24 áreas de gestión</span>
+                            <span class="anglo-pill">Modelo 360°</span>
+                            <span class="anglo-pill">Red internacional</span>
+                            <span class="anglo-pill">Resultados sostenibles</span>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="about-img-3 img-reveal">
+                            <div class="img-overlay"></div>
+                            <img src="assets/img/contenido/ima1.png" alt="Ingreso Anglo Consultores">
+                        </div>
+                        <div class="anglo-quote">
+                            <strong>No trabajamos desde la teoría:</strong> trabajamos desde la ejecución, el orden y los resultados.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ intro-section -->
+
+        <section class="testi-counter-area pb-150">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-metric-card">
+                            <span class="number">24+</span>
+                            <p>áreas de consultoría para cubrir el ciclo completo del negocio.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-metric-card">
+                            <span class="number">4</span>
+                            <p>Etapas de trabajo para pasar del diagnóstico a resultados reales.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-metric-card">
+                            <span class="number">360°</span>
+                            <p>Cobertura integral para estrategia, personas, finanzas y expansión.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-metric-card">
+                            <span class="number">1</span>
+                            <p>Modelo estructurado para operar una consultora empresarial profesional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ metrics-section -->
+
+        <section class="pb-150">
+            <div class="container">
+                <div class="row gy-4 align-items-stretch">
+                    <div class="col-lg-5">
+                        <div class="anglo-card">
+                            <span class="anglo-kicker">¿Qué es Anglo Consultores?</span>
+                            <h3>Una consultora empresarial 360°</h3>
+                            <p>Somos la consultora creada por la Universidad Corporativa Anglohispana e integrada por los expertos docentes y profesores de dicha institución, con el respaldo de la Cámara de Empresarios Hispanos en los EEUU.</p>
+                            <p>Acompañamos a las empresas en cada etapa de su evolución, desde la definición del rumbo hasta la expansión, la profesionalización y la continuidad del negocio.</p>
+                            <p>Integramos consultoría, metodología y seguimiento para que las decisiones no queden solo en ideas, sino que se conviertan en implementación y resultados medibles.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="anglo-card">
+                            <span class="anglo-kicker">Cobertura del modelo</span>
+                            <ul class="anglo-list">
+                                <li>Estrategia y dirección del negocio</li>
+                                <li>Finanzas y rentabilidad</li>
+                                <li>Ventas y crecimiento comercial</li>
+                                <li>Marketing y captación de clientes</li>
+                                <li>Operaciones y eficiencia interna</li>
+                                <li>Organización y procesos</li>
+                                <li>Talento humano y liderazgo</li>
+                                <li>Innovación y tecnología</li>
+                                <li>Legal, tributario y compliance</li>
+                                <li>Logística, compras y servicio al cliente</li>
+                                <li>Expansión, franquicias e internacionalización</li>
+                                <li>Gestión de crisis, gobernanza y sucesión</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ anglo-definition -->
+
+        <section class="pt-150 pb-150 anglo-section-dark">
+            <div class="container">
+                <div class="section-heading text-center white-content">
+                    <h4 class="sub-heading" data-text-animation="fade-in-right" data-split="char" data-duration="0.9" data-stagger="0.03"><img src="assets/img/icon/section-heading-2.png" alt="icon">Nuestro enfoque</h4>
+                    <h2 class="section-title" data-text-animation="fade-in-right" data-split="char" data-duration="0.6" data-stagger="0.03">De diagnóstico a <span>resultados reales</span></h2>
+                </div>
+                <div class="row gy-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-step-card">
+                            <span class="step-number">01</span>
+                            <h4>Diagnóstico empresarial</h4>
+                            <p>Analizamos la situación real del negocio: problemas, oportunidades y bloqueos.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-step-card">
+                            <span class="step-number">02</span>
+                            <h4>Definición de indicadores</h4>
+                            <p>Establecemos KPIs claros para medir crecimiento, rentabilidad y eficiencia.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-step-card">
+                            <span class="step-number">03</span>
+                            <h4>Acompañamiento estratégico</h4>
+                            <p>Desarrollamos sesiones directas con consultores especializados en cada área.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-step-card">
+                            <span class="step-number">04</span>
+                            <h4>Ejecución y seguimiento</h4>
+                            <p>Implementamos con control continuo, ajustes permanentes y foco en resultados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ anglo-steps -->
+
+        <section class="content-section bg-dark-1 pt-150 pb-150">
+            <div class="bg-pattern" data-background="assets/img/shapes/bg-pattern.png"></div>
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-6">
+                        <div class="content-info fade-wrapper">
+                            <div class="section-heading heading-2 mb-30 white-content">
+                                <h4 class="sub-heading" data-text-animation="fade-in-right" data-split="char" data-duration="0.9" data-stagger="0.03"><img src="assets/img/icon/section-heading-2.png" alt="icon">Nuestro diferencial</h4>
+                                <h2 class="section-title" data-text-animation="fade-in-right" data-split="char" data-duration="0.6" data-stagger="0.03">No entregamos solo recomendaciones. <span>Impulsamos implementación.</span></h2>
+                            </div>
+                            <p class="fade-top text-white">Anglo Consultores ordena la estructura del negocio, profesionaliza la gestión y acompaña la ejecución para transformar mejoras teóricas en crecimiento sostenible.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="anglo-card anglo-card-dark">
+                            <ul class="anglo-check-list">
+                                <li>Acompaña la implementación</li>
+                                <li>Ordena la estructura del negocio</li>
+                                <li>Profesionaliza la gestión</li>
+                                <li>Mejora la rentabilidad</li>
+                                <li>Optimiza procesos internos</li>
+                                <li>Desarrolla equipos y liderazgo</li>
+                                <li>Genera crecimiento sostenible</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ anglo-differential -->
+
+        <section class="team-section bg-white pt-150 pb-150">
+            <div class="container">
+                <div class="section-heading heading-2 text-center">
+                    <h4 class="sub-heading" data-text-animation="fade-in" data-duration="1.5"><img src="assets/img/icon/section-heading.png" alt="icon">áreas de consultoría</h4>
+                    <h2 class="section-title" data-text-animation="fade-in-right" data-split="char" data-duration="0.6" data-stagger="0.03">Un modelo completo para <span>dirigir, ordenar y escalar</span></h2>
+                </div>
+                <div class="row gy-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Dirección y estrategia</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Estrategia</li>
+                                <li>Gobernanza</li>
+                                <li>Crecimiento</li>
+                                <li>Emprendimiento</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Finanzas y control</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Finanzas</li>
+                                <li>Tributaria</li>
+                                <li>Indicadores</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Comercial y marketing</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Ventas</li>
+                                <li>Marketing</li>
+                                <li>Servicio al cliente</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Operaciones y estructura</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Operaciones</li>
+                                <li>Procesos</li>
+                                <li>Organización</li>
+                                <li>Logística</li>
+                                <li>Compras</li>
+                                <li>Calidad</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Personas y liderazgo</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Talento humano</li>
+                                <li>Liderazgo</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Innovación y tecnología</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Innovación</li>
+                                <li>Tecnología</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Expansión empresarial</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Franquicias</li>
+                                <li>Internacionalización</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6">
+                        <div class="anglo-card anglo-area-card">
+                            <h4>Protección del negocio</h4>
+                            <ul class="anglo-mini-list">
+                                <li>Legal</li>
+                                <li>Crisis</li>
+                                <li>Sucesión</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ anglo-areas -->
+
+        <section class="pb-150">
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-6">
+                        <div class="anglo-card">
+                            <span class="anglo-kicker">Modelo de franquicia</span>
+                            <h3>Una oportunidad para consultores y empresarios</h3>
+                            <p>La franquicia de Anglo Consultores permite operar bajo un modelo probado de consultoría empresarial integral, con metodología estructurada, herramientas de gestión y soporte continuo.</p>
+                            <h4>¿Qué ofrece la franquicia?</h4>
+                            <ul class="anglo-list">
+                                <li>Modelo de negocio validado internacionalmente</li>
+                                <li>Metodología de consultoría estructurada</li>
+                                <li>Acceso a las 24 áreas de especialización</li>
+                                <li>Herramientas de diagnóstico y gestión empresarial</li>
+                                <li>Soporte operativo y estratégico continuo</li>
+                                <li>Marca posicionada en el sector empresarial</li>
+                                <li>Sistema de trabajo 100% digital y escalable</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="anglo-card">
+                            <span class="anglo-kicker">¿A quién va dirigida?</span>
+                            <h3>Perfil ideal del franquiciado</h3>
+                            <ul class="anglo-list">
+                                <li>Consultores empresariales</li>
+                                <li>Coaches de negocios</li>
+                                <li>Economistas, administradores y ejecutivos</li>
+                                <li>Empresarios que desean diversificar ingresos</li>
+                                <li>Profesionales del mundo corporativo</li>
+                                <li>Personas con experiencia en gestión o ventas</li>
+                                <li>Emprendedores Apacionados</li>
+                                <li>Asesores comerciales</li>
+                                <li>Inversionistas inteligentes</li>
+                            </ul>
+                        </div>
+                        <div class="anglo-card mt-4">
+                            <span class="anglo-kicker">Beneficio clave</span>
+                            <h3>No necesitas crear una consultora desde cero.</h3>
+                            <p>Te integras a un sistema ya estructurado, con metodología, áreas definidas, procesos, contenidos y un modelo probado para atender empresas de forma profesional.</p>
+                            <a href="contact.html" class="cp-primary-btn mt-4">
+                                <span class="btn-text">
+                                    <span class="btn-text-1">Solicitar información</span>
+                                    <span class="btn-text-2">Solicitar información</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ anglo-franchise -->
+
+        <section class="testimonial-section-4 pt-150 pb-150">
+            <div class="container">
+                <div class="row gy-4 align-items-stretch">
+                    <div class="col-lg-7">
+                        <div class="section-heading heading-2">
+                            <h4 class="sub-heading" data-text-animation="fade-in" data-duration="1.5"><img src="assets/img/icon/section-heading.png" alt="icon">Resultado para las empresas clientes</h4>
+                            <h2 class="section-title" data-text-animation="fade-in-right" data-split="char" data-duration="0.6" data-stagger="0.03">Lo que buscan las empresas cuando trabajan con <span>Anglo Consultores</span></h2>
+                        </div>
+                        <div class="anglo-results-grid">
+                            <div class="anglo-result-item">Mayor orden interno</div>
+                            <div class="anglo-result-item">Mejores decisiones estratégicas</div>
+                            <div class="anglo-result-item">Incremento de rentabilidad</div>
+                            <div class="anglo-result-item">Equipos más eficientes</div>
+                            <div class="anglo-result-item">Procesos estructurados</div>
+                            <div class="anglo-result-item">Crecimiento sostenible</div>
+                            <div class="anglo-result-item">Profesionalización real del negocio</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="anglo-vision-card">
+                            <span class="anglo-kicker">Visión</span>
+                            <h3>La red de consultoría empresarial más completa y accesible</h3>
+                            <p>Somos la consultora creada por la Universidad Corporativa Anglohispana e integrada por los expertos docentes y profesores de dicha institución, con el respaldo de la Cámara de Empresarios Hispanos en los EEUU.</p>
+                            <p>Aspiramos a lograr que la experiencia de décadas de la Universidad Corporativa AngloHispana y su universo de 125 expertos en negocios, lleguen a catapultar al éxito internacional, la marca anglo consultores.</p>
+                            <p>Buscamos convertir a Anglo Consultores en la red de consultoría empresarial más completa y accesible para pymes en mercados hispanos y globales, impulsando la profesionalización de miles de empresas.</p>
+                            <p>La propuesta combina experiencia, estructura, metodología y escalabilidad para que más negocios puedan crecer con dirección, control y resultados.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- ./ anglo-results -->
+
+        <div id="site-footer"></div>
+        <!-- ./ footer-section -->
+
+        <div id="scroll-percentage"><span id="scroll-percentage-value"></span></div>
+        <!--scrollup-->
+
+        <!-- JS here -->
+        <script src="assets/js/vendor/jquary-3.7.1.min.js"></script>
+        <script src="assets/js/vendor/bootstrap-bundle.js"></script>
+        <script src="assets/js/vendor/imagesloaded-pkgd.js"></script>
+        <script src="assets/js/vendor/waypoints.min.js"></script>
+        <script src="assets/js/vendor/venobox.min.js"></script>
+        <script src="assets/js/vendor/odometer.min.js"></script>
+        <script src="assets/js/vendor/meanmenu.js"></script>
+        <script src="assets/js/vendor/jquery.isotope.js"></script>
+        <script src="assets/js/vendor/swiper.min.js"></script>
+        <script src="assets/js/vendor/split-type.min.js"></script>
+        <script src="assets/js/vendor/gsap.min.js"></script>
+        <script src="assets/js/vendor/scroll-trigger.min.js"></script>
+        <script src="assets/js/vendor/smooth-scroll.js"></script>
+        <script src="assets/js/vendor/jquery.carouselTicker.js"></script>
+        <script src="assets/js/vendor/nice-select.js"></script>
+        <script src="assets/js/site-footer.js?v=20261216"></script>
+        <script src="assets/js/contact.js"></script>
+        <script src="assets/js/main.js"></script>
+    </body>
+</html>
+
+
+

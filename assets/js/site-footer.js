@@ -1,0 +1,122 @@
+﻿(function () {
+  "use strict";
+
+  var mount = document.getElementById("site-footer");
+
+  if (!mount) {
+    return;
+  }
+
+  mount.innerHTML = [
+    '<footer class="footer-section overflow-hidden">',
+    '    <div class="bg-pattern" data-background="assets/img/shapes/bg-pattern.png"></div>',
+    '    <div class="container">',
+    '        <div class="footer-text text-center">',
+    '            <h1 class="footer-header">conversemos <a href="contact.html" class="contact-btn"><i class="fa-regular fa-arrow-right"></i></a></h1>',
+    "        </div>",
+    '        <div class="row footer-wrap">',
+    '            <div class="col-lg-3 col-md-6">',
+    '                <div class="footer-widget">',
+    '                    <div class="widget-header">',
+    '                        <div class="footer-logo">',
+    '                            <a href="index.html"><img src="assets/img/logo/logo-1.png" alt="Anglo Consultores"></a>',
+    "                        </div>",
+    "                    </div>",
+    '                    <p class="mb-25">Estrategia, gesti&oacute;n y acompa&ntilde;amiento <br> para empresas que quieren crecer.</p>',
+    '                    <ul class="social-list">',
+    '                        <li class="facebook">',
+    '                            <a href="https://www.facebook.com/profile.php?id=61597690558213" target="_blank" rel="noopener noreferrer" aria-label="Facebook Anglo Consultores"><i class="fab fa-facebook-f"></i></a>',
+    "                        </li>",
+    '                        <li class="instagram">',
+    '                            <a href="https://www.instagram.com/angloconsultoresonline/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Anglo Consultores"><i class="fab fa-instagram"></i></a>',
+    "                        </li>",
+    '                        <li class="linkedin">',
+    '                            <a href="https://www.linkedin.com/in/anglo-consultores-636831456/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Anglo Consultores"><i class="fab fa-linkedin-in"></i></a>',
+    "                        </li>",
+    '                        <li class="youtube">',
+    '                            <a href="https://www.youtube.com/@AngloConsultoresOnline" target="_blank" rel="noopener noreferrer" aria-label="YouTube Anglo Consultores"><i class="fab fa-youtube"></i></a>',
+    "                        </li>",
+    '                        <li class="tiktok">',
+    '                            <a href="https://www.tiktok.com/@angloconsultores" target="_blank" rel="noopener noreferrer" aria-label="TikTok Anglo Consultores"><i class="fab fa-tiktok"></i></a>',
+    "                        </li>",
+    '                        <li class="x-twitter">',
+    '                            <a href="https://x.com/Angloconsultor" target="_blank" rel="noopener noreferrer" aria-label="X Anglo Consultores"><svg class="icon-x" viewBox="0 0 512 512" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg></a>',
+    "                        </li>",
+    "                    </ul>",
+    "                </div>",
+    "            </div>",
+    '            <div class="col-lg-3 col-md-6">',
+    '                <div class="footer-widget footer-col-2">',
+    '                    <div class="widget-header">',
+    '                        <h3 class="widget-title">Contacto legal</h3>',
+    "                    </div>",
+    '                    <ul class="address-list">',
+    '                        <li class="footer-address"><span>1209 Mountain Road Pl NE, Ste&nbsp;N</span><span>Albuquerque, NM 87110</span></li>',
+    '                        <li><a href="mailto:info@angloconsultores.com">info@angloconsultores.com</a></li>',
+    '                        <li><a href="https://angloconsultores.com" target="_blank" rel="noopener">angloconsultores.com</a></li>',
+    "                    </ul>",
+    "                </div>",
+    "            </div>",
+    '            <div class="col-lg-3 col-md-6">',
+    '                <div class="footer-widget footer-col-2">',
+    '                    <div class="widget-header">',
+    '                        <h3 class="widget-title">P&aacute;ginas</h3>',
+    "                    </div>",
+    '                    <ul class="footer-list">',
+    '                        <li><a href="index.html">Inicio</a></li>',
+    '                        <li><a href="about.html">Nosotros</a></li>',
+    '                        <li><a href="service.html">Consultor&iacute;a</a></li>',
+    '                        <li><a href="contact.html">Contacto</a></li>',
+    '                        <li><a href="terminos.html">T&eacute;rminos</a></li>',
+    '                        <li><a href="privacidad.html">Privacidad</a></li>',
+    "                    </ul>",
+    "                </div>",
+    "            </div>",
+    '            <div class="col-lg-3 col-md-6">',
+    '                <div class="footer-widget">',
+    '                    <div class="widget-header">',
+    '                        <h3 class="widget-title">Suscr&iacute;base</h3>',
+    "                    </div>",
+    '                    <div class="footer-form mb-20">',
+    '                        <form action="mail.php" method="post" class="ts-subscribe-form ajax-subscribe-form">',
+    '                            <input class="form-control" type="email" name="email" placeholder="Correo electr&oacute;nico">',
+    '                            <input type="hidden" name="action" value="mailchimpsubscribe">',
+    '                            <button class="submit" aria-label="Enviar suscripci&oacute;n"><i class="fa-light fa-paper-plane"></i></button>',
+    "                        </form>",
+    "                    </div>",
+    '                    <div class="form-check form-item">',
+    '                        <input class="form-check-input" type="checkbox" value="" id="footer-terms">',
+    '                        <label class="form-check-label" for="footer-terms">Acepto los t&eacute;rminos y condiciones</label>',
+    "                    </div>",
+    "                </div>",
+    "            </div>",
+    "        </div>",
+    "    </div>",
+    '    <div class="copyright-area">',
+    '        <div class="container">',
+    '            <div class="row copyright-content">',
+    '                <div class="col-md-6">',
+    "                    <p>&copy; 2026 Anglo Consultores. Todos los derechos reservados.</p>",
+    "                </div>",
+    '                <div class="col-md-6">',
+    '                    <ul class="copyright-list">',
+    '                        <li><a href="terminos.html">T&eacute;rminos y condiciones</a></li>',
+    '                        <li><a href="privacidad.html">Pol&iacute;tica de privacidad</a></li>',
+    "                    </ul>",
+    "                </div>",
+    "            </div>",
+    "        </div>",
+    "    </div>",
+    "</footer>"
+  ].join("");
+
+  var backgroundNodes = mount.querySelectorAll("[data-background]");
+
+  backgroundNodes.forEach(function (node) {
+    var image = node.getAttribute("data-background");
+
+    if (image) {
+      node.style.backgroundImage = "url(" + image + ")";
+    }
+  });
+})();

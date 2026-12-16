@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Avatar masculino de Ramon Liam</title>
+  <desc id="desc">Retrato ilustrado de un cliente masculino con estilo corporativo.</desc>
+  <defs>
+    <linearGradient id="bg" x1="14" y1="11" x2="104" y2="111" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#083B5C"/>
+      <stop offset="1" stop-color="#06192F"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="29" y1="82" x2="91" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B2744"/>
+      <stop offset="1" stop-color="#002E4F"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <circle cx="60" cy="60" r="58"/>
+    </clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="url(#bg)"/>
+  <g clip-path="url(#clip)">
+    <circle cx="92" cy="22" r="16" fill="#E6CF55" opacity=".9"/>
+    <circle cx="25" cy="94" r="28" fill="#E6CF55" opacity=".16"/>
+    <path fill="url(#jacket)" d="M18 121c3-28 20-45 42-45s39 17 42 45H18Z"/>
+    <path fill="#F4D0AE" d="M47 69h26v15c0 8-26 8-26 0V69Z"/>
+    <path fill="#F7D7BB" d="M34 47c0-17 11-30 26-30s26 13 26 30c0 19-11 34-26 34S34 66 34 47Z"/>
+    <path fill="#1C2435" d="M32 47c0-21 14-36 32-34 13 1 23 10 26 24-12-1-25-5-35-15-5 9-13 15-23 18v7Z"/>
+    <path fill="#1C2435" d="M37 45c6-2 12-7 17-14 7 9 18 14 32 16 0-17-11-33-29-33-16 0-27 13-20 31Z" opacity=".75"/>
+    <path fill="#E5B894" d="M53 62c3 3 10 3 14 0-1 5-4 8-7 8s-6-3-7-8Z"/>
+    <circle cx="50" cy="50" r="3" fill="#102238"/>
+    <circle cx="70" cy="50" r="3" fill="#102238"/>
+    <path stroke="#102238" stroke-linecap="round" stroke-width="3" d="M51 41c-4-2-8-1-11 2M69 41c4-2 8-1 11 2"/>
+    <path stroke="#D49D78" stroke-linecap="round" stroke-width="3" d="M60 52v7"/>
+    <path fill="#F8F5F3" d="M45 82 60 96l15-14 4 39H41l4-39Z"/>
+    <path fill="#E6CF55" d="M56 93h8l3 28H53l3-28Z"/>
+    <path fill="#002E4F" d="M25 121c3-18 12-32 24-39l11 14 11-14c12 7 21 21 24 39H25Z" opacity=".92"/>
+  </g>
+  <circle cx="60" cy="60" r="57" fill="none" stroke="#E6CF55" stroke-width="3"/>
+</svg>
