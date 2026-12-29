@@ -40,12 +40,63 @@ iframe {
   padding-bottom: clamp(70px, 9vw, 150px);
 }
 
-.icon-x,
 .icon-tiktok {
   display: inline-block;
   width: 1em;
   height: 1em;
   vertical-align: -0.125em;
+}
+
+/* Campo antispam (honeypot): invisible para personas */
+.hp-field {
+  position: absolute !important;
+  left: -9999px !important;
+  width: 1px !important;
+  height: 1px !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+/* Consentimiento en formularios */
+.form-consent {
+  position: relative;
+  margin: 4px 0 24px;
+}
+
+.consent-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.consent-label input[type="checkbox"] {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin-top: 3px;
+  accent-color: var(--cp-color-heading-primary);
+}
+
+.consent-label a,
+.footer-widget .form-check-label a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-widget .form-check-label a {
+  color: inherit;
+}
+
+.footer-widget .form-check-label a:hover {
+  color: var(--cp-color-theme-primary);
+}
+
+/* Logos de clientes: solo referencia visual, sin enlace */
+.sponsor-logo {
+  display: inline-block;
 }
 
 /* ---------- 2. Header ---------- */

@@ -13,6 +13,11 @@ function send_response(int $status_code, string $message): void
     exit;
 }
 
+function text_length(string $value): int
+{
+    return function_exists("mb_strlen") ? mb_strlen($value, "UTF-8") : strlen($value);
+}
+
 function clean_text(string $value): string
 {
     return str_replace(array("\r", "\n"), array(" ", " "), strip_tags(trim($value)));
@@ -33,9 +38,18 @@ if ($host !== "") {
 $form_action = trim($_POST["action"] ?? "");
 $email = filter_var(trim($_POST["email"] ?? ""), FILTER_SANITIZE_EMAIL);
 
+// Antispam: el campo "website" está oculto para personas; si llega con contenido es un bot.
+if (trim((string) ($_POST["website"] ?? "")) !== "") {
+    send_response(200, "Gracias. Su solicitud fue recibida.");
+}
+
 if ($form_action === "mailchimpsubscribe") {
     if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
         send_response(400, "Ingrese un correo electrónico válido.");
+    }
+
+    if (empty($_POST["terms"])) {
+        send_response(400, "Debe aceptar los términos y la política de privacidad.");
     }
 
     $subject = "Nueva suscripción desde el sitio web";
@@ -63,6 +77,14 @@ $message = trim(strip_tags($_POST["message"] ?? ""));
 
 if ($fullname === "" || $message === "" || !filter_var($email, FILTER_VALIDATE_EMAIL)) {
     send_response(400, "Complete nombre, correo y mensaje para continuar.");
+}
+
+if (empty($_POST["privacy"])) {
+    send_response(400, "Debe aceptar la política de privacidad para enviar el mensaje.");
+}
+
+if (text_length($fullname) > 120 || text_length($subject) > 160 || text_length($message) > 4000) {
+    send_response(400, "El mensaje es demasiado largo. Resúmalo e inténtelo nuevamente.");
 }
 
 $email_subject = $subject !== "" ? $subject : "Nuevo mensaje de $fullname";

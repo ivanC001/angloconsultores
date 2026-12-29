@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://angloconsultores.com/sitemap.xml

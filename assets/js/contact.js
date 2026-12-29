@@ -41,6 +41,7 @@ $(function() {
 			$('#email').val('');
 			$('#subject').val('');
 			$('#message').val('');
+			$('#contact-privacy').prop('checked', false);
 		})
 		.fail(function(data) {
 			// Make sure that the formMessages div has the 'error' class.
@@ -76,6 +77,7 @@ $(function() {
 		.done(function(response) {
 			subscribeMessages.removeClass('alert-danger').addClass('alert-success').text(response);
 			subscribeForm.find('input[type=\"email\"]').val('');
+			$('#footer-terms').prop('checked', false);
 		})
 		.fail(function(data) {
 			subscribeMessages.removeClass('alert-success').addClass('alert-danger');

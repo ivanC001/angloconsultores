@@ -20,45 +20,52 @@
         });
     }
 
-    // 4. ENVÍO DEL FORMULARIO A PHP (AJAX)
-    if (contactForm) {
-        contactForm.addEventListener('submit', (e) => {
+    // 4. ENVÍO DE LOS FORMULARIOS A PHP (AJAX) — contact.html y franquicia.html
+    const mensajesError = {
+        'correo-invalido': 'CORREO NO VÁLIDO',
+        'datos-incompletos': 'COMPLETA TODOS LOS CAMPOS',
+        'privacidad': 'ACEPTA LA POLÍTICA DE PRIVACIDAD'
+    };
+
+    document.querySelectorAll('#contactFormTest, #contactForm').forEach((form) => {
+        form.addEventListener('submit', (e) => {
             e.preventDefault();
-            const submitBtn = contactForm.querySelector('.submit-btn');
+            const submitBtn = form.querySelector('.submit-btn');
             const originalText = submitBtn.innerText;
+
+            const restaurar = () => {
+                setTimeout(() => {
+                    submitBtn.innerText = originalText;
+                    submitBtn.style.backgroundColor = '';
+                    submitBtn.disabled = false;
+                }, 3500);
+            };
 
             submitBtn.innerText = 'ENVIANDO...';
             submitBtn.disabled = true;
 
-            const formData = new FormData(contactForm);
-
-            fetch('enviar.php', { //
+            fetch(form.getAttribute('action') || 'enviar.php', {
                 method: 'POST',
-                body: formData
+                body: new FormData(form)
             })
-            .then(response => response.text())
-            .then(result => {
-                submitBtn.innerText = '¡MENSAJE ENVIADO!';
-                submitBtn.style.backgroundColor = '#2ECC71';
-                contactForm.reset();
-
-                setTimeout(() => {
-                    submitBtn.innerText = originalText;
-                    submitBtn.style.backgroundColor = '';
-                    submitBtn.disabled = false;
-                }, 3000);
+            .then((response) => response.text().then((texto) => ({ ok: response.ok, texto: texto.trim() })))
+            .then(({ ok, texto }) => {
+                if (ok && texto === 'success') {
+                    submitBtn.innerText = '¡MENSAJE ENVIADO!';
+                    submitBtn.style.backgroundColor = '#2ECC71';
+                    form.reset();
+                } else {
+                    submitBtn.innerText = mensajesError[texto] || 'ERROR AL ENVIAR';
+                    submitBtn.style.backgroundColor = '#E74C3C';
+                }
+                restaurar();
             })
-            .catch(error => {
+            .catch((error) => {
                 console.error('Error:', error);
                 submitBtn.innerText = 'ERROR AL ENVIAR';
                 submitBtn.style.backgroundColor = '#E74C3C';
-
-                setTimeout(() => {
-                    submitBtn.innerText = originalText;
-                    submitBtn.style.backgroundColor = '';
-                    submitBtn.disabled = false;
-                }, 3000);
+                restaurar();
             });
         });
-    }
+    });
 });
