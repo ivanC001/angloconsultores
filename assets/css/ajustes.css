@@ -507,9 +507,57 @@ iframe {
 
 .director-text {
   max-width: 620px;
-  margin-bottom: 32px;
+  margin-bottom: 16px;
   font-size: 17px;
   line-height: 1.7;
+}
+
+.director-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin: 28px 0 32px;
+  padding: 0;
+  list-style: none;
+}
+
+.director-highlights li {
+  padding: 16px 18px;
+  border: 1px solid rgba(0, 46, 79, 0.12);
+  border-radius: 14px;
+  background: #f8f5f3;
+}
+
+.director-highlights strong {
+  display: block;
+  color: var(--cp-color-heading-primary);
+  font-family: var(--cp-ff-heading);
+  font-size: clamp(24px, 2.2vw, 30px);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.director-highlights span {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+@media (max-width: 575px) {
+  .director-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .director-highlights li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .director-highlights span {
+    margin-top: 0;
+  }
 }
 
 .director-footer {
